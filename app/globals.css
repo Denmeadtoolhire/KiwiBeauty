@@ -1,0 +1,27 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --cream: #F8F4F1;
+  --blush: #F2E5E4;
+  --terracotta: #A34A21;
+  --terracotta-light: #C0663A;
+  --brown: #301D10;
+  --brown-mid: #5C3D22;
+  --gold: #B8964E;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background-color: var(--cream);
+  color: var(--brown);
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+}
